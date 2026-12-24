@@ -1,0 +1,11 @@
+# Enable URL rewriting
+RewriteEngine On
+
+# If the request is a folder or file, serve it directly
+RewriteCond %{REQUEST_FILENAME} -d [OR]
+RewriteCond %{REQUEST_FILENAME} -f
+RewriteRule ^ - [L]
+
+# If a .html version of the request exists, serve it
+RewriteCond %{REQUEST_FILENAME}.html -f
+RewriteRule ^(.+)$ $1.html [L]
