@@ -1,7 +1,7 @@
 "use client"
 import React, { useEffect, useState } from 'react'
 import EkanamUspsDesk from './EkanamUspsDesk';
-import EkanamUspsMob from './EkanamUspsmob';
+import EkanamUspsMob from './EkanamUspsMob';
 import { prefix } from '../../../config';
 import { useIsMobile } from '../hooks/useIsMobile';
 
